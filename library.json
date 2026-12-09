@@ -1,0 +1,1019 @@
+{
+ "type": "climbing-log-library",
+ "version": 1,
+ "exercises": [
+  {
+   "name": "Tindeq max pull",
+   "cat": "Fingers",
+   "match": [
+    "tindeq.*max",
+    "max\\s*pull"
+   ],
+   "desc": "Max-effort pull on the Tindeq, 20 mm half crimp. Log peak kg.",
+   "part": {
+    "label": "Tindeq max pull",
+    "type": "time",
+    "sets": 6,
+    "work": 7,
+    "rest": 120,
+    "sides": true,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Tindeq easy pulls",
+   "cat": "Fingers",
+   "match": [
+    "tindeq"
+   ],
+   "desc": "Easy pulls at 40–50% of max for tendons.",
+   "part": {
+    "label": "Tindeq easy pulls",
+    "type": "time",
+    "sets": 10,
+    "work": 10,
+    "rest": 20,
+    "sides": true
+   }
+  },
+  {
+   "name": "Warm-up",
+   "cat": "Climbing",
+   "match": [
+    "warm.?up"
+   ],
+   "desc": "Easy climbing → gradually harder → a few easy hangs before anything maximal.",
+   "part": {
+    "label": "Warm-up",
+    "type": "duration",
+    "min": 20
+   }
+  },
+  {
+   "name": "Campus board",
+   "cat": "Climbing",
+   "match": [
+    "campus"
+   ],
+   "desc": "Ladders on the campus board. Write the rung pattern (e.g. 1-4-7) in the note. Fast, powerful, big rungs first.",
+   "part": {
+    "label": "Campus board",
+    "type": "reps",
+    "sets": 3,
+    "reps": 2,
+    "rest": 180
+   }
+  },
+  {
+   "name": "Power endurance",
+   "cat": "Climbing",
+   "match": [
+    "power\\s*endurance",
+    "4\\s*[×x]\\s*4",
+    "circuit"
+   ],
+   "desc": "4×4s, circuits or linked problems – pump allowed, technique must hold. Write the format in the note.",
+   "part": {
+    "label": "Power endurance",
+    "type": "reps",
+    "sets": 4,
+    "reps": 4,
+    "rest": 240
+   }
+  },
+  {
+   "name": "ARC",
+   "cat": "Climbing",
+   "match": [
+    "(^|\\s)arc\\b"
+   ],
+   "desc": "Continuous easy climbing at pump 2–3/10. Write the focus of the day in the note (silent feet, hover hands, small footholds…).",
+   "part": {
+    "label": "ARC",
+    "type": "duration",
+    "min": 45
+   }
+  },
+  {
+   "name": "Board session",
+   "cat": "Climbing",
+   "match": [
+    "board\\s*(climb|session|attempt)",
+    "^board",
+    "try\\s*hard",
+    "limit\\s*(attempts|moves)",
+    "moon\\s*board",
+    "tension",
+    "kilter"
+   ],
+   "desc": "Tension / Moon / spray-wall session. Write the type in the note: limit, flash practice, pyramid, moderate.",
+   "part": {
+    "label": "Board session",
+    "type": "attempts",
+    "rest": 210
+   }
+  },
+  {
+   "name": "Project / outdoor",
+   "cat": "Climbing",
+   "match": [
+    "project",
+    "outdoor"
+   ],
+   "desc": "Outdoor day or projecting. Note the crag, route/boulder and attempts.",
+   "part": {
+    "label": "Project / outdoor",
+    "type": "attempts",
+    "rest": 270
+   }
+  },
+  {
+   "name": "Lead / routes",
+   "cat": "Climbing",
+   "match": [
+    "lead",
+    "route"
+   ],
+   "desc": "Rope climbing – onsight, redpoint or route intervals. Note what you did.",
+   "part": {
+    "label": "Lead / routes",
+    "type": "attempts",
+    "rest": 600
+   }
+  },
+  {
+   "name": "Volume climbing",
+   "cat": "Climbing",
+   "match": [
+    "volume",
+    "open\\s*climbing"
+   ],
+   "desc": "Many climbs 2–3 grades below max, smooth and quiet feet.",
+   "part": {
+    "label": "Volume climbing",
+    "type": "duration",
+    "min": 60
+   }
+  },
+  {
+   "name": "Max hangs 30 mm",
+   "cat": "Fingers",
+   "match": [
+    "max\\s*hang.*30(?!.*(2|two)\\s*hand)",
+    "one\\s*arm\\s*hang.*30",
+    "max\\s*hangs?\\s*1\\s*arm"
+   ],
+   "desc": "1 arm, half crimp. Weight in kg: negative = pulley assistance, 0 = bodyweight, positive = added. Finish each hang with 1–2 s left.",
+   "part": {
+    "label": "Max hangs 30 mm",
+    "type": "time",
+    "sets": 5,
+    "work": 10,
+    "rest": 180,
+    "sides": true,
+    "log": true,
+    "unit": "kg",
+    "weight": -10,
+    "rir": 1
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Max hangs – other",
+   "cat": "Fingers",
+   "match": [
+    "max\\s*hang"
+   ],
+   "desc": "Other max hangs (2 hands, 20 mm…). Write edge and grip in the note.",
+   "part": {
+    "label": "Max hangs – other",
+    "type": "time",
+    "sets": 5,
+    "work": 10,
+    "rest": 180,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Finger lift 20 mm",
+   "cat": "Fingers",
+   "match": [
+    "finger\\s*lift"
+   ],
+   "desc": "Lift a loaded block off the floor with one hand on a 20 mm edge, engaging MCP and PIP joints.",
+   "part": {
+    "label": "Finger lift 20 mm",
+    "type": "time",
+    "sets": 5,
+    "work": 5,
+    "rest": 120,
+    "sides": true,
+    "log": true,
+    "unit": "kg",
+    "weight": 45,
+    "rir": 1
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Yielding isometric 20 mm",
+   "cat": "Fingers",
+   "match": [
+    "yielding"
+   ],
+   "desc": "Overhead 20 mm pull, yielding isometric.",
+   "part": {
+    "label": "Yielding isometric 20 mm",
+    "type": "time",
+    "sets": 2,
+    "work": 7,
+    "rest": 180,
+    "sides": true,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Finger curl 20 mm",
+   "cat": "Fingers",
+   "match": [
+    "finger\\s*curl"
+   ],
+   "desc": "Overhead 20 mm pull – finger curl.",
+   "part": {
+    "label": "Finger curl 20 mm",
+    "type": "time",
+    "sets": 5,
+    "work": 5,
+    "rest": 120,
+    "sides": true,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Overhead handle pull",
+   "cat": "Fingers",
+   "match": [
+    "handle\\s*pull"
+   ],
+   "desc": "Overhead pull on a handle – arm/pulling strength test.",
+   "part": {
+    "label": "Overhead handle pull",
+    "type": "time",
+    "sets": 2,
+    "work": 5,
+    "rest": 180,
+    "sides": true,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Edge pick-up",
+   "cat": "Fingers",
+   "match": [
+    "edge\\s*pick"
+   ],
+   "desc": "Pick up a loaded edge (max, density or curl-in). Write the variant in the note.",
+   "part": {
+    "label": "Edge pick-up",
+    "type": "time",
+    "sets": 5,
+    "work": 5,
+    "rest": 120,
+    "sides": true,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Critical Force test",
+   "cat": "Fingers",
+   "match": [
+    "critical\\s*force"
+   ],
+   "desc": "Tindeq Critical Force protocol – follow the app.",
+   "part": {
+    "label": "Critical Force test",
+    "type": "duration",
+    "min": 10
+   }
+  },
+  {
+   "name": "Repeaters",
+   "cat": "Fingers",
+   "match": [
+    "repeater"
+   ],
+   "desc": "Hangboard repeaters, e.g. 7 s on / 3 s off ×6. Note edge and grip.",
+   "part": {
+    "label": "Repeaters",
+    "type": "time",
+    "sets": 6,
+    "work": 7,
+    "rest": 3,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Easy hangs",
+   "cat": "Fingers",
+   "match": [
+    "easy.*hang",
+    "density",
+    "dead\\s*hang"
+   ],
+   "desc": "Long, easy hangs for tendons and pulleys (40–50% effort).",
+   "part": {
+    "label": "Easy hangs",
+    "type": "time",
+    "sets": 10,
+    "work": 10,
+    "rest": 20
+   }
+  },
+  {
+   "name": "Deadlift",
+   "cat": "Strength",
+   "match": [
+    "deadlift"
+   ],
+   "desc": "Barbell deadlift – flat back, bar close.",
+   "part": {
+    "label": "Deadlift",
+    "type": "reps",
+    "sets": 4,
+    "reps": 4,
+    "rest": 180,
+    "log": true,
+    "unit": "kg",
+    "weight": 95,
+    "rir": 2
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Explosive pull-ups",
+   "cat": "Strength",
+   "match": [
+    "explosive"
+   ],
+   "desc": "As fast as possible up, controlled down. Reset between reps.",
+   "part": {
+    "label": "Explosive pull-ups",
+    "type": "reps",
+    "sets": 6,
+    "reps": 2,
+    "rest": 120
+   }
+  },
+  {
+   "name": "Eccentric pull-ups",
+   "cat": "Strength",
+   "match": [
+    "eccentric\\s*pull"
+   ],
+   "desc": "Lower slowly over 5 s.",
+   "part": {
+    "label": "Eccentric pull-ups",
+    "type": "reps",
+    "sets": 3,
+    "reps": 3,
+    "rest": 120
+   }
+  },
+  {
+   "name": "Wide grip pull-ups",
+   "cat": "Strength",
+   "match": [
+    "wide\\s*grip"
+   ],
+   "desc": "Wide grip pull-ups.",
+   "part": {
+    "label": "Wide grip pull-ups",
+    "type": "reps",
+    "sets": 3,
+    "reps": 8,
+    "rest": 120
+   }
+  },
+  {
+   "name": "Weighted pull-ups",
+   "cat": "Strength",
+   "match": [
+    "weighted\\s*pull",
+    "^pull-?ups?$"
+   ],
+   "desc": "Weighted pull-ups. kg: positive = added, negative = assisted.",
+   "part": {
+    "label": "Weighted pull-ups",
+    "type": "reps",
+    "sets": 4,
+    "reps": 3,
+    "rest": 180,
+    "log": true,
+    "unit": "kg",
+    "weight": 40,
+    "rir": 2
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Lock-offs",
+   "cat": "Strength",
+   "match": [
+    "lock-?off"
+   ],
+   "desc": "1-arm lock-off holds (90°, 120°) or lock-off training on the wall. Note the angle.",
+   "part": {
+    "label": "Lock-offs",
+    "type": "time",
+    "sets": 3,
+    "work": 5,
+    "rest": 90,
+    "sides": true,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Nordic curls",
+   "cat": "Strength",
+   "match": [
+    "nordic",
+    "hamstring\\s*ecc"
+   ],
+   "desc": "Lower as slowly as possible. Helps heel hooks.",
+   "part": {
+    "label": "Nordic curls",
+    "type": "reps",
+    "sets": 3,
+    "reps": 5,
+    "rest": 90
+   }
+  },
+  {
+   "name": "Hamstring curls",
+   "cat": "Strength",
+   "match": [
+    "hamstring\\s*curl"
+   ],
+   "desc": "Machine or slider hamstring curls.",
+   "part": {
+    "label": "Hamstring curls",
+    "type": "reps",
+    "sets": 4,
+    "reps": 8,
+    "rest": 90,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Single-leg bridge",
+   "cat": "Strength",
+   "match": [
+    "leg\\s*bridge"
+   ],
+   "desc": "Single-leg glute bridge with outstretched leg.",
+   "part": {
+    "label": "Single-leg bridge",
+    "type": "reps",
+    "sets": 3,
+    "reps": 10,
+    "rest": 60,
+    "sides": true
+   }
+  },
+  {
+   "name": "Push-ups",
+   "cat": "Strength",
+   "match": [
+    "push-?up",
+    "\\bdips?\\b"
+   ],
+   "desc": "Push-ups (incl. suspended) or dips.",
+   "part": {
+    "label": "Push-ups",
+    "type": "reps",
+    "sets": 3,
+    "reps": 12,
+    "rest": 90
+   }
+  },
+  {
+   "name": "Bench press",
+   "cat": "Strength",
+   "match": [
+    "bench\\s*press",
+    "chest\\s*press"
+   ],
+   "desc": "Barbell or dumbbell bench / incline press.",
+   "part": {
+    "label": "Bench press",
+    "type": "reps",
+    "sets": 4,
+    "reps": 8,
+    "rest": 120,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Chest fly",
+   "cat": "Strength",
+   "match": [
+    "\\bfly\\b"
+   ],
+   "desc": "Dumbbell or cable fly.",
+   "part": {
+    "label": "Chest fly",
+    "type": "reps",
+    "sets": 3,
+    "reps": 10,
+    "rest": 90,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Shoulder press",
+   "cat": "Strength",
+   "match": [
+    "shoulder\\s*press"
+   ],
+   "desc": "Overhead press.",
+   "part": {
+    "label": "Shoulder press",
+    "type": "reps",
+    "sets": 3,
+    "reps": 8,
+    "rest": 120,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Cossack squats",
+   "cat": "Strength",
+   "match": [
+    "cossack"
+   ],
+   "desc": "Side-to-side deep squat – strength + hip mobility.",
+   "part": {
+    "label": "Cossack squats",
+    "type": "reps",
+    "sets": 3,
+    "reps": 6,
+    "rest": 60,
+    "sides": true
+   }
+  },
+  {
+   "name": "Squat",
+   "cat": "Strength",
+   "match": [
+    "squat"
+   ],
+   "desc": "Back or goblet squat.",
+   "part": {
+    "label": "Squat",
+    "type": "reps",
+    "sets": 5,
+    "reps": 6,
+    "rest": 120,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Low row",
+   "cat": "Strength",
+   "match": [
+    "\\brow\\b"
+   ],
+   "desc": "Seated cable row.",
+   "part": {
+    "label": "Low row",
+    "type": "reps",
+    "sets": 4,
+    "reps": 8,
+    "rest": 90,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Hanging leg raises",
+   "cat": "Strength",
+   "match": [
+    "leg\\s*raise"
+   ],
+   "desc": "Slow, knees to chest → straight legs.",
+   "part": {
+    "label": "Hanging leg raises",
+    "type": "reps",
+    "sets": 3,
+    "reps": 8,
+    "rest": 60
+   }
+  },
+  {
+   "name": "Pike compression lifts",
+   "cat": "Strength",
+   "match": [
+    "pike"
+   ],
+   "desc": "Seated, straight legs, lift heels off the floor for 2 s.",
+   "part": {
+    "label": "Pike compression lifts",
+    "type": "reps",
+    "sets": 3,
+    "reps": 10,
+    "rest": 60
+   }
+  },
+  {
+   "name": "Hollow body hold",
+   "cat": "Strength",
+   "match": [
+    "hollow"
+   ],
+   "desc": "Lower back pressed down, arms and legs long.",
+   "part": {
+    "label": "Hollow body hold",
+    "type": "time",
+    "sets": 3,
+    "work": 30,
+    "rest": 45
+   }
+  },
+  {
+   "name": "Face pulls",
+   "cat": "Prevention",
+   "match": [
+    "face\\s*pull"
+   ],
+   "desc": "Cable/band face pulls – upper back and rotator cuff.",
+   "part": {
+    "label": "Face pulls",
+    "type": "reps",
+    "sets": 3,
+    "reps": 15,
+    "rest": 60,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Shoulder external rotation",
+   "cat": "Prevention",
+   "match": [
+    "external\\s*rotation"
+   ],
+   "desc": "Elbow at your side, rotate the forearm out. Light and slow.",
+   "part": {
+    "label": "Shoulder external rotation",
+    "type": "reps",
+    "sets": 3,
+    "reps": 12,
+    "rest": 60,
+    "sides": true,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Shoulder internal rotation",
+   "cat": "Prevention",
+   "match": [
+    "internal\\s*rotation"
+   ],
+   "desc": "Elbow at your side, rotate the forearm in. Light and slow.",
+   "part": {
+    "label": "Shoulder internal rotation",
+    "type": "reps",
+    "sets": 3,
+    "reps": 12,
+    "rest": 60,
+    "sides": true,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Shoulder rotation",
+   "cat": "Prevention",
+   "match": [
+    "shoulder\\s*rotation"
+   ],
+   "desc": "General shoulder rotation work with band or cable.",
+   "part": {
+    "label": "Shoulder rotation",
+    "type": "reps",
+    "sets": 3,
+    "reps": 12,
+    "rest": 60,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Y-T-W",
+   "cat": "Prevention",
+   "match": [
+    "y-?t-?w",
+    "\\btrx\\b"
+   ],
+   "desc": "Raise straight arms in Y, T and W shapes (light weights or TRX).",
+   "part": {
+    "label": "Y-T-W",
+    "type": "reps",
+    "sets": 3,
+    "reps": 8,
+    "rest": 60
+   }
+  },
+  {
+   "name": "Shoulder shrugs",
+   "cat": "Prevention",
+   "match": [
+    "shrug"
+   ],
+   "desc": "Shoulder shrugs, 1 or 2 arms.",
+   "part": {
+    "label": "Shoulder shrugs",
+    "type": "reps",
+    "sets": 3,
+    "reps": 10,
+    "rest": 60,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Reverse wrist curls",
+   "cat": "Prevention",
+   "match": [
+    "reverse\\s*wrist",
+    "wrist\\s*extension",
+    "forearm\\s*extensor"
+   ],
+   "desc": "Forearm on thigh, palm down – extensors.",
+   "part": {
+    "label": "Reverse wrist curls",
+    "type": "reps",
+    "sets": 3,
+    "reps": 15,
+    "rest": 60,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Reverse curls",
+   "cat": "Prevention",
+   "match": [
+    "reverse\\s*curl"
+   ],
+   "desc": "Barbell reverse curls – brachioradialis and forearm.",
+   "part": {
+    "label": "Reverse curls",
+    "type": "reps",
+    "sets": 3,
+    "reps": 10,
+    "rest": 60,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Wrist flexion hold",
+   "cat": "Prevention",
+   "match": [
+    "wrist\\s*flexion\\s*hold"
+   ],
+   "desc": "Isometric hold for the inner elbow tendons. Pain max 3/10.",
+   "part": {
+    "label": "Wrist flexion hold",
+    "type": "time",
+    "sets": 5,
+    "work": 40,
+    "rest": 60,
+    "sides": true
+   }
+  },
+  {
+   "name": "Wrist curls",
+   "cat": "Prevention",
+   "match": [
+    "wrist\\s*(flexion\\s*)?curl",
+    "forearm\\s*flexor"
+   ],
+   "desc": "Wrist flexion curls, slow on the way down.",
+   "part": {
+    "label": "Wrist curls",
+    "type": "reps",
+    "sets": 3,
+    "reps": 10,
+    "rest": 60,
+    "log": true,
+    "unit": "kg"
+   },
+   "unit": "kg"
+  },
+  {
+   "name": "Pronation hold",
+   "cat": "Prevention",
+   "match": [
+    "pronation"
+   ],
+   "desc": "Hold a hammer by the end and stop it rotating. Inner elbow tendons.",
+   "part": {
+    "label": "Pronation hold",
+    "type": "time",
+    "sets": 5,
+    "work": 40,
+    "rest": 60,
+    "sides": true
+   }
+  },
+  {
+   "name": "Finger extensions",
+   "cat": "Prevention",
+   "match": [
+    "finger\\s*extension"
+   ],
+   "desc": "Rubber band around the fingertips, open the hand.",
+   "part": {
+    "label": "Finger extensions",
+    "type": "reps",
+    "sets": 3,
+    "reps": 25,
+    "rest": 30
+   }
+  },
+  {
+   "name": "Calf raises",
+   "cat": "Prevention",
+   "match": [
+    "calf"
+   ],
+   "desc": "Single-leg calf raises on a step.",
+   "part": {
+    "label": "Calf raises",
+    "type": "reps",
+    "sets": 3,
+    "reps": 12,
+    "rest": 60,
+    "sides": true
+   }
+  },
+  {
+   "name": "Toe curls",
+   "cat": "Prevention",
+   "match": [
+    "toe\\s*curl"
+   ],
+   "desc": "Scrunch a towel with your toes.",
+   "part": {
+    "label": "Toe curls",
+    "type": "time",
+    "sets": 2,
+    "work": 60,
+    "rest": 30
+   }
+  },
+  {
+   "name": "Seated straddle heel raise",
+   "cat": "Mobility",
+   "match": [
+    "straddle"
+   ],
+   "desc": "Seated straddle, lift the heels – active hip mobility for high feet.",
+   "part": {
+    "label": "Seated straddle heel raise",
+    "type": "reps",
+    "sets": 3,
+    "reps": 8,
+    "rest": 45,
+    "sides": true
+   }
+  },
+  {
+   "name": "Mobility / yoga",
+   "cat": "Mobility",
+   "match": [
+    "yoga",
+    "mobility",
+    "stretch",
+    "pigeon",
+    "frog",
+    "down\\s*dog"
+   ],
+   "desc": "Yoga, Down Dog, stretching, pigeon, frog… note the focus.",
+   "part": {
+    "label": "Mobility / yoga",
+    "type": "duration",
+    "min": 15
+   }
+  },
+  {
+   "name": "Run",
+   "cat": "Cardio",
+   "match": [
+    "(^|\\s)run(ning)?\\b",
+    "easy\\s*run",
+    "jog"
+   ],
+   "desc": "Easy run, zone 1–2 unless planned otherwise.",
+   "part": {
+    "label": "Run",
+    "type": "cardio",
+    "min": 30,
+    "log": true,
+    "unit": "km"
+   },
+   "unit": "km",
+   "cardio": true
+  },
+  {
+   "name": "Cycling",
+   "cat": "Cardio",
+   "match": [
+    "cycl",
+    "bike"
+   ],
+   "desc": "Bike ride (not the commute).",
+   "part": {
+    "label": "Cycling",
+    "type": "cardio",
+    "min": 45,
+    "log": true,
+    "unit": "km"
+   },
+   "unit": "km",
+   "cardio": true
+  },
+  {
+   "name": "Ski touring",
+   "cat": "Cardio",
+   "match": [
+    "ski"
+   ],
+   "desc": "Ski touring day.",
+   "part": {
+    "label": "Ski touring",
+    "type": "cardio",
+    "min": 240,
+    "log": true,
+    "unit": "km"
+   },
+   "unit": "km",
+   "cardio": true
+  },
+  {
+   "name": "Walk",
+   "cat": "Cardio",
+   "match": [
+    "walk",
+    "hik"
+   ],
+   "desc": "Walk or hike.",
+   "part": {
+    "label": "Walk",
+    "type": "cardio",
+    "min": 30,
+    "log": true,
+    "unit": "km"
+   },
+   "unit": "km",
+   "cardio": true
+  }
+ ]
+}

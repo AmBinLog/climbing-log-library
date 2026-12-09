@@ -1,6 +1,6 @@
 {
  "type": "climbing-log-library",
- "version": 3,
+ "version": 4,
  "exercises": [
   {
    "name": "Romanian deadlift",
@@ -825,12 +825,20 @@
    "match": [
     "critical\\s*force"
    ],
-   "desc": "Tindeq Critical Force protocol – follow the app.",
+   "desc": "Tindeq Critical Force protocol – do it in the Tindeq app, then log the critical force for each hand.",
    "part": {
     "label": "Critical Force test",
-    "type": "duration",
-    "min": 10
+    "type": "reps",
+    "sets": 1,
+    "reps": 1,
+    "sides": true,
+    "log": true,
+    "unit": "kg",
+    "rest": 0,
+    "test": "cf",
+    "min": 25
    },
+   "unit": "kg",
    "how": [
     "Follow the Tindeq app protocol (7 s on / 3 s off until failure).",
     "Fully warmed up, fresh fingers.",

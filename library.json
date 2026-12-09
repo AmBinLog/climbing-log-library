@@ -1,7 +1,110 @@
 {
  "type": "climbing-log-library",
- "version": 4,
+ "version": 5,
  "exercises": [
+  {
+   "name": "Easy edge pick-up 20 mm",
+   "cat": "Fingers",
+   "match": [
+    "easy.*edge\\s*pick",
+    "edge\\s*pick.*easy"
+   ],
+   "desc": "Light tendon work: pick up a 20 mm edge with a set weight (about 40–45 % of your max finger lift), hold 10 s. Alternate open hand and half crimp. Same weight both hands.",
+   "part": {
+    "label": "Easy edge pick-up 20 mm",
+    "type": "time",
+    "sets": 6,
+    "work": 10,
+    "rest": 20,
+    "sides": true,
+    "log": true,
+    "unit": "kg",
+    "weight": 20,
+    "rir": 5
+   },
+   "unit": "kg",
+   "how": [
+    "Same 20 mm edge and set weight every time – about 40–45 % of your max lift.",
+    "Lift just off the floor, hold 10 s, put it down, 20 s rest.",
+    "Alternate open hand and half crimp. Should feel easy (RIR 5)."
+   ]
+  },
+  {
+   "name": "One-arm scap shrug (hold)",
+   "cat": "Prevention",
+   "match": [
+    "(one|1).?arm.*scap",
+    "scap.*(one|1).?arm",
+    "scap.*hold"
+   ],
+   "desc": "Hang on a bar or jug with one straight arm, pull the shoulder down and in so the body rises a few cm, hold the top. kg: − = feet/pulley assistance.",
+   "part": {
+    "label": "One-arm scap shrug (hold)",
+    "type": "time",
+    "sets": 3,
+    "work": 5,
+    "rest": 60,
+    "sides": true,
+    "log": true,
+    "unit": "kg",
+    "weight": 0,
+    "rir": 2
+   },
+   "unit": "kg",
+   "how": [
+    "Hang on a bar or jug with one straight arm.",
+    "Pull the shoulder down and towards the spine – the body rises a few cm, the elbow stays straight.",
+    "Hold the top 5 s, lower slowly. Use the feet or a pulley to assist at first."
+   ]
+  },
+  {
+   "name": "One-arm dead hang",
+   "cat": "Prevention",
+   "match": [
+    "(one|1).?arm\\s*dead",
+    "dead\\s*hang.*(one|1).?arm"
+   ],
+   "desc": "Hang from a bar or big jug with one arm, shoulder slightly engaged (not hanging in the joint). Start with feet or pulley assistance if needed.",
+   "part": {
+    "label": "One-arm dead hang",
+    "type": "time",
+    "sets": 3,
+    "work": 10,
+    "rest": 60,
+    "sides": true,
+    "log": true,
+    "unit": "kg",
+    "weight": 0,
+    "rir": 2
+   },
+   "unit": "kg",
+   "how": [
+    "Big jug or bar, one arm, shoulder lightly engaged.",
+    "Hang 10 s, keep the body still, other hand ready.",
+    "Progress: 10 → 20 → 30 s, then less assistance."
+   ]
+  },
+  {
+   "name": "Dead hang (two arms)",
+   "cat": "Mobility",
+   "match": [
+    "dead\\s*hang",
+    "passive\\s*hang"
+   ],
+   "desc": "Relaxed hang from a bar or big jugs – lets the shoulders and spine decompress. Breathe slowly, let the shoulders rise towards the ears.",
+   "part": {
+    "label": "Dead hang (two arms)",
+    "type": "time",
+    "sets": 3,
+    "work": 30,
+    "rest": 60
+   },
+   "how": [
+    "Bar or big jugs, shoulder-width grip.",
+    "Relax completely and breathe slowly for 30 s.",
+    "Feet down between sets – evening shoulder maintenance."
+   ]
+  },
   {
    "name": "Romanian deadlift",
    "cat": "Strength",
@@ -876,8 +979,7 @@
    "cat": "Fingers",
    "match": [
     "easy.*hang",
-    "density",
-    "dead\\s*hang"
+    "density"
    ],
    "desc": "Long, easy hangs for tendons and pulleys (40–50% effort).",
    "part": {

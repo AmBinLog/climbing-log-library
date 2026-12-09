@@ -1,6 +1,6 @@
 {
  "type": "climbing-log-library",
- "version": 1,
+ "version": 2,
  "exercises": [
   {
    "name": "Tindeq max pull",
@@ -18,7 +18,8 @@
     "rest": 120,
     "sides": true,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 0
    },
    "unit": "kg"
   },
@@ -35,7 +36,10 @@
     "sets": 10,
     "work": 10,
     "rest": 20,
-    "sides": true
+    "sides": true,
+    "rir": 5,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -165,12 +169,12 @@
     "one\\s*arm\\s*hang.*30",
     "max\\s*hangs?\\s*1\\s*arm"
    ],
-   "desc": "1 arm, half crimp. Weight in kg: negative = pulley assistance, 0 = bodyweight, positive = added. Finish each hang with 1–2 s left.",
+   "desc": "1 arm, half crimp, 6 s. Weight in kg: negative = pulley assistance, 0 = bodyweight, positive = added. Target RIR 1 = 1 s left.",
    "part": {
     "label": "Max hangs 30 mm",
     "type": "time",
     "sets": 5,
-    "work": 10,
+    "work": 6,
     "rest": 180,
     "sides": true,
     "log": true,
@@ -194,7 +198,8 @@
     "work": 10,
     "rest": 180,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 1
    },
    "unit": "kg"
   },
@@ -204,7 +209,7 @@
    "match": [
     "finger\\s*lift"
    ],
-   "desc": "Lift a loaded block off the floor with one hand on a 20 mm edge, engaging MCP and PIP joints.",
+   "desc": "Lift a loaded block off the floor with one hand on a 20 mm edge, engaging MCP and PIP joints. Target RIR 1 = 1 s left.",
    "part": {
     "label": "Finger lift 20 mm",
     "type": "time",
@@ -234,7 +239,8 @@
     "rest": 180,
     "sides": true,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 1
    },
    "unit": "kg"
   },
@@ -253,7 +259,8 @@
     "rest": 120,
     "sides": true,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 1
    },
    "unit": "kg"
   },
@@ -272,7 +279,8 @@
     "rest": 180,
     "sides": true,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 1
    },
    "unit": "kg"
   },
@@ -291,7 +299,8 @@
     "rest": 120,
     "sides": true,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 1
    },
    "unit": "kg"
   },
@@ -322,7 +331,8 @@
     "work": 7,
     "rest": 3,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -340,7 +350,10 @@
     "type": "time",
     "sets": 10,
     "work": 10,
-    "rest": 20
+    "rest": 20,
+    "rir": 5,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -375,7 +388,10 @@
     "type": "reps",
     "sets": 6,
     "reps": 2,
-    "rest": 120
+    "rest": 120,
+    "rir": 2,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -390,7 +406,10 @@
     "type": "reps",
     "sets": 3,
     "reps": 3,
-    "rest": 120
+    "rest": 120,
+    "rir": 2,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -405,7 +424,10 @@
     "type": "reps",
     "sets": 3,
     "reps": 8,
-    "rest": 120
+    "rest": 120,
+    "rir": 2,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -444,7 +466,8 @@
     "rest": 90,
     "sides": true,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -461,7 +484,10 @@
     "type": "reps",
     "sets": 3,
     "reps": 5,
-    "rest": 90
+    "rest": 90,
+    "rir": 2,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -478,7 +504,8 @@
     "reps": 8,
     "rest": 90,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -495,7 +522,10 @@
     "sets": 3,
     "reps": 10,
     "rest": 60,
-    "sides": true
+    "sides": true,
+    "rir": 2,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -511,7 +541,10 @@
     "type": "reps",
     "sets": 3,
     "reps": 12,
-    "rest": 90
+    "rest": 90,
+    "rir": 2,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -529,7 +562,8 @@
     "reps": 8,
     "rest": 120,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -547,7 +581,8 @@
     "reps": 10,
     "rest": 90,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -565,7 +600,8 @@
     "reps": 8,
     "rest": 120,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -582,7 +618,10 @@
     "sets": 3,
     "reps": 6,
     "rest": 60,
-    "sides": true
+    "sides": true,
+    "rir": 2,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -599,7 +638,8 @@
     "reps": 6,
     "rest": 120,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -617,7 +657,8 @@
     "reps": 8,
     "rest": 90,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -633,7 +674,10 @@
     "type": "reps",
     "sets": 3,
     "reps": 8,
-    "rest": 60
+    "rest": 60,
+    "rir": 2,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -648,7 +692,10 @@
     "type": "reps",
     "sets": 3,
     "reps": 10,
-    "rest": 60
+    "rest": 60,
+    "rir": 2,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -663,7 +710,10 @@
     "type": "time",
     "sets": 3,
     "work": 30,
-    "rest": 45
+    "rest": 45,
+    "rir": 2,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -680,7 +730,8 @@
     "reps": 15,
     "rest": 60,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -699,7 +750,8 @@
     "rest": 60,
     "sides": true,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -718,7 +770,8 @@
     "rest": 60,
     "sides": true,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -736,7 +789,8 @@
     "reps": 12,
     "rest": 60,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -753,7 +807,10 @@
     "type": "reps",
     "sets": 3,
     "reps": 8,
-    "rest": 60
+    "rest": 60,
+    "rir": 2,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -770,7 +827,8 @@
     "reps": 10,
     "rest": 60,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -790,7 +848,8 @@
     "reps": 15,
     "rest": 60,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -808,7 +867,8 @@
     "reps": 10,
     "rest": 60,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -825,7 +885,10 @@
     "sets": 5,
     "work": 40,
     "rest": 60,
-    "sides": true
+    "sides": true,
+    "rir": 3,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -843,7 +906,8 @@
     "reps": 10,
     "rest": 60,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "rir": 2
    },
    "unit": "kg"
   },
@@ -860,7 +924,10 @@
     "sets": 5,
     "work": 40,
     "rest": 60,
-    "sides": true
+    "sides": true,
+    "rir": 3,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -875,7 +942,10 @@
     "type": "reps",
     "sets": 3,
     "reps": 25,
-    "rest": 30
+    "rest": 30,
+    "rir": 3,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -891,7 +961,10 @@
     "sets": 3,
     "reps": 12,
     "rest": 60,
-    "sides": true
+    "sides": true,
+    "rir": 2,
+    "log": true,
+    "unit": "kg"
    }
   },
   {
@@ -906,7 +979,10 @@
     "type": "time",
     "sets": 2,
     "work": 60,
-    "rest": 30
+    "rest": 30,
+    "rir": 3,
+    "log": true,
+    "unit": "kg"
    }
   },
   {

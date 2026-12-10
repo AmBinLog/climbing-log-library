@@ -2366,7 +2366,8 @@
     "rest": 30,
     "rir": 3,
     "log": true,
-    "unit": "kg"
+    "unit": "kg",
+    "sides": true
    },
    "how": [
     "Rubber band around the fingertips.",
@@ -2376,7 +2377,7 @@
    "svg": "<svg viewBox=\"0 0 200 170\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;stroke:var(--ink);stroke-width:6;stroke-linecap:round;fill:none\"><rect x=\"74\" y=\"96\" width=\"48\" height=\"44\" rx=\"10\" fill=\"var(--card)\"/><line x1=\"80\" y1=\"96\" x2=\"80\" y2=\"60\"><animate attributeName=\"x2\" values=\"80;62;80\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"60;52;60\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><line x1=\"92\" y1=\"96\" x2=\"92\" y2=\"60\"><animate attributeName=\"x2\" values=\"92;86;92\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"60;52;60\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><line x1=\"104\" y1=\"96\" x2=\"104\" y2=\"60\"><animate attributeName=\"x2\" values=\"104;110;104\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"60;52;60\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><line x1=\"116\" y1=\"96\" x2=\"116\" y2=\"60\"><animate attributeName=\"x2\" values=\"116;134;116\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"60;52;60\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><line x1=\"74\" y1=\"118\" x2=\"58\" y2=\"100\"/><ellipse cx=\"104\" cy=\"62\" rx=\"30\" ry=\"6\" style=\"stroke:var(--acc)\" stroke-width=\"2\"><animate attributeName=\"rx\" values=\"30;50;30\" dur=\"2.4s\" repeatCount=\"indefinite\"/></ellipse><text x=\"40\" y=\"160\" style=\"stroke:none;fill:var(--mut);font:12px sans-serif\">Open against the band</text></svg>",
    "form": {
     "type": "reps",
-    "sides": false,
+    "sides": true,
     "fields": [
      "rir"
     ]

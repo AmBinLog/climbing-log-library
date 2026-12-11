@@ -1,6 +1,6 @@
 {
  "type": "climbing-log-library",
- "version": 8,
+ "version": 9,
  "exercises": [
   {
    "name": "Critical Force test",
@@ -157,14 +157,14 @@
      "match": [
       "\\bmax"
      ],
-     "how": "Short, heavy hangs at RIR 0–1 – builds max finger strength."
+     "how": "Short, heavy hangs close to your limit – builds max finger strength."
     },
     {
      "name": "Easy",
      "match": [
       "easy"
      ],
-     "how": "Low load, about 40–50 % – for tendons and recovery. Should feel easy."
+     "how": "Low load – for tendons and recovery. Should feel easy."
     },
     {
      "name": "Density",
@@ -240,14 +240,14 @@
      "match": [
       "\\bmax"
      ],
-     "how": "Short, heavy hangs at RIR 0–1 – builds max finger strength."
+     "how": "Short, heavy hangs close to your limit – builds max finger strength."
     },
     {
      "name": "Easy",
      "match": [
       "easy"
      ],
-     "how": "Low load, about 40–50 % – for tendons and recovery. Should feel easy."
+     "how": "Low load – for tendons and recovery. Should feel easy."
     },
     {
      "name": "Density",
@@ -326,14 +326,14 @@
      "match": [
       "\\bmax"
      ],
-     "how": "Short, heavy hangs at RIR 0–1 – builds max finger strength."
+     "how": "Short, heavy hangs close to your limit – builds max finger strength."
     },
     {
      "name": "Easy",
      "match": [
       "easy"
      ],
-     "how": "Low load, about 40–50 % – for tendons and recovery. Should feel easy."
+     "how": "Low load – for tendons and recovery. Should feel easy."
     },
     {
      "name": "Density",
@@ -411,14 +411,14 @@
      "match": [
       "\\bmax"
      ],
-     "how": "Short, heavy hangs at RIR 0–1 – builds max finger strength."
+     "how": "Short, heavy hangs close to your limit – builds max finger strength."
     },
     {
      "name": "Easy",
      "match": [
       "easy"
      ],
-     "how": "Low load, about 40–50 % – for tendons and recovery. Should feel easy."
+     "how": "Low load – for tendons and recovery. Should feel easy."
     },
     {
      "name": "Density",
@@ -496,14 +496,14 @@
       "\\bmax",
       "finger\\s*lift"
      ],
-     "how": "Heavy lift at RIR 0–1 – builds max finger strength."
+     "how": "Heavy lift close to your limit – builds max finger strength."
     },
     {
      "name": "Easy",
      "match": [
       "easy"
      ],
-     "how": "Low load, about 40–50 % of your max – for tendons and recovery."
+     "how": "Low load – for tendons and recovery. Should feel easy."
     },
     {
      "name": "Density",
@@ -567,7 +567,7 @@
      "match": [
       "easy"
      ],
-     "how": "40–50 % of your max, smooth and steady – for tendons and recovery."
+     "how": "Low load, smooth and steady – for tendons and recovery."
     },
     {
      "name": "Warm-up",
@@ -623,7 +623,7 @@
      "match": [
       "easy"
      ],
-     "how": "40–50 % of your max, smooth and steady – for tendons and recovery."
+     "how": "Low load, smooth and steady – for tendons and recovery."
     },
     {
      "name": "Warm-up",
@@ -2762,7 +2762,7 @@
     "Continuous easy climbing without coming off.",
     "Pump stays at 2–3/10 – you should be able to chat."
    ],
-   "tempo": "Tempo: slow and calm unless the variant says otherwise.",
+   "tempo": "Tempo: slow and calm.",
    "form": {
     "type": "duration",
     "sides": false
@@ -2780,7 +2780,8 @@
      "match": [
       "hover"
      ],
-     "how": "Hover the hand over each hold for a second before grabbing."
+     "how": "Hover the hand over each hold before grabbing – how long is in the plan note.",
+     "tempo": "Tempo: hover, then place the hand precisely – no snatching."
     },
     {
      "name": "Small footholds",
@@ -2801,7 +2802,8 @@
      "match": [
       "slow"
      ],
-     "how": "Every move in slow motion."
+     "how": "Every move in slow motion.",
+     "tempo": "Tempo: every move in slow motion – hands and feet."
     },
     {
      "name": "Foot match everywhere",

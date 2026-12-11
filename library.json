@@ -1,6 +1,6 @@
 {
  "type": "climbing-log-library",
- "version": 14,
+ "version": 15,
  "exercises": [
   {
    "name": "Weighted pull-up test",
@@ -949,7 +949,7 @@
    "svg": "<svg viewBox=\"0 0 200 170\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;stroke:var(--ink);stroke-width:5;stroke-linecap:round;fill:none\"><rect x=\"110\" y=\"104\" width=\"12\" height=\"6\" rx=\"2\" style=\"stroke:var(--g);fill:var(--g2)\"/><line x1=\"116\" y1=\"110\" x2=\"116\" y2=\"128\" style=\"stroke:var(--mut);stroke-width:2\"/><rect x=\"109\" y=\"128\" width=\"14\" height=\"8\" rx=\"2\" style=\"stroke:var(--acc);fill:none\"/><line x1=\"116\" y1=\"136\" x2=\"116\" y2=\"164\" style=\"stroke:var(--mut);stroke-width:2\"/><line x1=\"60\" y1=\"164\" x2=\"150\" y2=\"164\" style=\"stroke:var(--mut);stroke-width:2\"/><text x=\"132\" y=\"134\" style=\"stroke:none;fill:var(--acc);font:bold 12px sans-serif\">kg<animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"2.4s\" repeatCount=\"indefinite\"/></text><g><line x1=\"98\" y1=\"56\" x2=\"102\" y2=\"100\"><animate attributeName=\"x1\" values=\"98;98;98\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"56;52;56\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"102;102;102\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"100;97;100\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><line x1=\"98\" y1=\"56\" x2=\"88\" y2=\"78\"><animate attributeName=\"x1\" values=\"98;98;98\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"56;52;56\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"88;88;88\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"78;78;78\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><line x1=\"88\" y1=\"78\" x2=\"84\" y2=\"98\"><animate attributeName=\"x1\" values=\"88;88;88\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"78;78;78\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"84;84;84\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"98;98;98\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><line x1=\"98\" y1=\"56\" x2=\"112\" y2=\"80\"><animate attributeName=\"x1\" values=\"98;98;98\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"56;52;56\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"112;112;112\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"80;80;80\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><line x1=\"112\" y1=\"80\" x2=\"116\" y2=\"104\"><animate attributeName=\"x1\" values=\"112;112;112\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"80;80;80\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"116;116;116\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"104;104;104\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><line x1=\"102\" y1=\"100\" x2=\"94\" y2=\"132\"><animate attributeName=\"x1\" values=\"102;102;102\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"100;97;100\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"94;94;94\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"132;132;132\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><line x1=\"94\" y1=\"132\" x2=\"90\" y2=\"164\"><animate attributeName=\"x1\" values=\"94;94;94\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"132;132;132\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"90;90;90\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"164;164;164\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><line x1=\"102\" y1=\"100\" x2=\"112\" y2=\"132\"><animate attributeName=\"x1\" values=\"102;102;102\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"100;97;100\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"112;112;112\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"132;132;132\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><line x1=\"112\" y1=\"132\" x2=\"116\" y2=\"164\"><animate attributeName=\"x1\" values=\"112;112;112\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"132;132;132\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"116;116;116\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"164;164;164\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/></line><circle r=\"9\" cx=\"96\" cy=\"42\" fill=\"var(--card)\"><animate attributeName=\"cx\" values=\"96;96;96\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/><animate attributeName=\"cy\" values=\"42;38;42\" keyTimes=\"0.000;0.500;1.000\" dur=\"2.4s\" repeatCount=\"indefinite\"/></circle></g></svg>"
   },
   {
-   "name": "One-arm scap shrug (hold)",
+   "name": "One-arm scap shrug",
    "cat": "Prevention",
    "match": [
     "scap\\s*shrug",
@@ -971,7 +971,7 @@
     ]
    },
    "part": {
-    "label": "One-arm scap shrug (hold)",
+    "label": "One-arm scap shrug",
     "type": "time",
     "sets": 3,
     "work": 10,
@@ -980,7 +980,24 @@
     "log": true,
     "unit": "kg"
    },
-   "svg": "<svg viewBox=\"0 0 200 170\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;stroke:var(--ink);stroke-width:5;stroke-linecap:round;fill:none\"><path d=\"M86 22 Q100 10 114 22 Z\" style=\"stroke:var(--g);fill:var(--g2)\"/><g><line x1=\"100\" y1=\"74\" x2=\"100\" y2=\"122\"><animate attributeName=\"x1\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"74;66;66;74\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"122;114;114;122\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"74\" x2=\"90\" y2=\"98\"><animate attributeName=\"x1\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"74;66;66;74\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"90;90;90;90\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"98;98;98;98\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"90\" y1=\"98\" x2=\"96\" y2=\"120\"><animate attributeName=\"x1\" values=\"90;90;90;90\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"98;98;98;98\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"96;96;96;96\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"120;120;120;120\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"74\" x2=\"100\" y2=\"50\"><animate attributeName=\"x1\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"74;66;66;74\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"50;50;50;50\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"50\" x2=\"100\" y2=\"26\"><animate attributeName=\"x1\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"50;50;50;50\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"26;26;26;26\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"122\" x2=\"96\" y2=\"146\"><animate attributeName=\"x1\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"122;114;114;122\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"96;96;96;96\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"146;138;138;146\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"96\" y1=\"146\" x2=\"98\" y2=\"166\"><animate attributeName=\"x1\" values=\"96;96;96;96\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"146;138;138;146\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"98;98;98;98\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"166;158;158;166\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"122\" x2=\"106\" y2=\"146\"><animate attributeName=\"x1\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"122;114;114;122\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"106;106;106;106\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"146;138;138;146\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"106\" y1=\"146\" x2=\"106\" y2=\"166\"><animate attributeName=\"x1\" values=\"106;106;106;106\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"146;138;138;146\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"106;106;106;106\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"166;158;158;166\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><circle r=\"9\" cx=\"88\" cy=\"60\" fill=\"var(--card)\"><animate attributeName=\"cx\" values=\"88;90;90;88\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"cy\" values=\"60;54;54;60\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></circle></g><text x=\"18\" y=\"160\" style=\"stroke:none;fill:var(--mut);font:12px sans-serif\">hold 5 s</text></svg>"
+   "svg": "<svg viewBox=\"0 0 200 170\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;stroke:var(--ink);stroke-width:5;stroke-linecap:round;fill:none\"><path d=\"M86 22 Q100 10 114 22 Z\" style=\"stroke:var(--g);fill:var(--g2)\"/><g><line x1=\"100\" y1=\"74\" x2=\"100\" y2=\"122\"><animate attributeName=\"x1\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"74;66;66;74\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"122;114;114;122\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"74\" x2=\"90\" y2=\"98\"><animate attributeName=\"x1\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"74;66;66;74\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"90;90;90;90\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"98;98;98;98\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"90\" y1=\"98\" x2=\"96\" y2=\"120\"><animate attributeName=\"x1\" values=\"90;90;90;90\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"98;98;98;98\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"96;96;96;96\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"120;120;120;120\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"74\" x2=\"100\" y2=\"50\"><animate attributeName=\"x1\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"74;66;66;74\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"50;50;50;50\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"50\" x2=\"100\" y2=\"26\"><animate attributeName=\"x1\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"50;50;50;50\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"26;26;26;26\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"122\" x2=\"96\" y2=\"146\"><animate attributeName=\"x1\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"122;114;114;122\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"96;96;96;96\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"146;138;138;146\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"96\" y1=\"146\" x2=\"98\" y2=\"166\"><animate attributeName=\"x1\" values=\"96;96;96;96\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"146;138;138;146\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"98;98;98;98\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"166;158;158;166\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"122\" x2=\"106\" y2=\"146\"><animate attributeName=\"x1\" values=\"100;100;100;100\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"122;114;114;122\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"106;106;106;106\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"146;138;138;146\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"106\" y1=\"146\" x2=\"106\" y2=\"166\"><animate attributeName=\"x1\" values=\"106;106;106;106\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"146;138;138;146\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"106;106;106;106\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"166;158;158;166\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></line><circle r=\"9\" cx=\"88\" cy=\"60\" fill=\"var(--card)\"><animate attributeName=\"cx\" values=\"88;90;90;88\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"cy\" values=\"60;54;54;60\" keyTimes=\"0.000;0.333;0.667;1.000\" dur=\"3s\" repeatCount=\"indefinite\"/></circle></g><text x=\"18\" y=\"160\" style=\"stroke:none;fill:var(--mut);font:12px sans-serif\">hold 5 s</text></svg>",
+   "variants": [
+    {
+     "name": "Hold",
+     "match": [
+      "hold"
+     ],
+     "how": "Pull the shoulder down, then hold the top position for the planned time."
+    },
+    {
+     "name": "Reps",
+     "match": [
+      "reps"
+     ],
+     "type": "reps",
+     "how": "Shoulder down 1 s, hold 1 s, lower 2 s – as reps."
+    }
+   ]
   },
   {
    "name": "One-arm dead hang",
@@ -1359,44 +1376,6 @@
    "credit": "Photos: Free Exercise DB (public domain)"
   },
   {
-   "name": "Reverse wrist curls",
-   "cat": "Prevention",
-   "match": [
-    "reverse\\s*wrist",
-    "wrist\\s*extension"
-   ],
-   "desc": "Wrist extensors: lift the back of the hand.",
-   "how": [
-    "Sit, forearm on the thigh or bench, palm down, the hand past the edge.",
-    "Only the wrist moves – lift the back of the hand up, lower slowly.",
-    "Light weight – the extensors (outer elbow side) tire fast. Balances all the gripping."
-   ],
-   "tempo": "Tempo: up 1 s · pause 1 s at the top · down 3 s · pause 1 s at the bottom.",
-   "form": {
-    "type": "reps",
-    "sides": true,
-    "fields": [
-     "kg",
-     "rir"
-    ]
-   },
-   "part": {
-    "label": "Reverse wrist curls",
-    "type": "reps",
-    "sets": 3,
-    "reps": 8,
-    "rest": 90,
-    "sides": true,
-    "log": true,
-    "unit": "kg"
-   },
-   "img": [
-    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench/0.jpg",
-    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench/1.jpg"
-   ],
-   "credit": "Photos: Free Exercise DB (public domain)"
-  },
-  {
    "name": "Reverse biceps curls",
    "cat": "Prevention",
    "match": [
@@ -1433,13 +1412,72 @@
    "credit": "Photos: Free Exercise DB (public domain)"
   },
   {
-   "name": "Wrist flexion hold",
+   "name": "Wrist extension",
+   "cat": "Prevention",
+   "match": [
+    "wrist\\s*extension",
+    "reverse\\s*wrist"
+   ],
+   "desc": "Wrist extensors (outer elbow side): lift the back of the hand – held still or moving. Balances all the gripping.",
+   "how": [
+    "Sit, forearm on the thigh or bench, palm down, the hand past the edge.",
+    "Only the wrist moves – lift the back of the hand up, lower slowly.",
+    "Light weight – the extensors (outer elbow side) tire fast. Balances all the gripping."
+   ],
+   "tempo": "Tempo: up 1 s · pause 1 s at the top · down 3 s · pause 1 s at the bottom.",
+   "form": {
+    "type": "reps",
+    "sides": true,
+    "fields": [
+     "kg",
+     "rir"
+    ]
+   },
+   "part": {
+    "label": "Wrist extension",
+    "type": "reps",
+    "sets": 3,
+    "reps": 8,
+    "rest": 90,
+    "sides": true,
+    "log": true,
+    "unit": "kg"
+   },
+   "img": [
+    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench/0.jpg",
+    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench/1.jpg"
+   ],
+   "credit": "Photos: Free Exercise DB (public domain)",
+   "variants": [
+    {
+     "name": "Reps",
+     "match": [
+      "reps",
+      "curls?"
+     ],
+     "type": "reps",
+     "how": "Lift the back of the hand up (1 s), lower slowly (3 s). Only the wrist moves."
+    },
+    {
+     "name": "Hold",
+     "match": [
+      "hold",
+      "isometric"
+     ],
+     "type": "time",
+     "how": "Hold the wrist straight (in line with the forearm) with the palm down, completely still – the weight tries to bend the wrist down."
+    }
+   ]
+  },
+  {
+   "name": "Wrist flexion",
    "cat": "Prevention",
    "match": [
     "wrist\\s*flexion",
-    "flexion\\s*hold"
+    "flexion\\s*hold",
+    "wrist\\s*curls?"
    ],
-   "desc": "Isometric hold for the wrist flexors – the main rehab for the inner (medial) elbow.",
+   "desc": "Wrist flexors – the main rehab for the inner (medial) elbow. Hold = still, Reps = moving.",
    "how": [
     "Sit, forearm on the thigh, palm up, the hand hanging just past the knee.",
     "Hold a dumbbell with the wrist straight – in line with the forearm, not bent up or down.",
@@ -1456,7 +1494,7 @@
     ]
    },
    "part": {
-    "label": "Wrist flexion hold",
+    "label": "Wrist flexion",
     "type": "time",
     "sets": 3,
     "work": 10,
@@ -1469,44 +1507,27 @@
     "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench/0.jpg",
     "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench/1.jpg"
    ],
-   "credit": "Photos: Free Exercise DB (public domain)"
-  },
-  {
-   "name": "Wrist curls",
-   "cat": "Prevention",
-   "match": [
-    "wrist\\s*curls?"
-   ],
-   "desc": "Wrist flexors: curl the wrist up.",
-   "how": [
-    "Sit, forearm on the thigh or bench, palm up, the hand past the edge.",
-    "Lower the weight slowly as far as is comfortable, then curl the wrist up – only the wrist moves.",
-    "Same muscles as the wrist flexion hold, but moving: use it once the hold feels easy and pain-free."
-   ],
-   "tempo": "Tempo: up 1 s · pause 1 s · down 3 s.",
-   "form": {
-    "type": "reps",
-    "sides": true,
-    "fields": [
-     "kg",
-     "rir"
-    ]
-   },
-   "part": {
-    "label": "Wrist curls",
-    "type": "reps",
-    "sets": 3,
-    "reps": 8,
-    "rest": 90,
-    "sides": true,
-    "log": true,
-    "unit": "kg"
-   },
-   "img": [
-    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench/0.jpg",
-    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench/1.jpg"
-   ],
-   "credit": "Photos: Free Exercise DB (public domain)"
+   "credit": "Photos: Free Exercise DB (public domain)",
+   "variants": [
+    {
+     "name": "Hold",
+     "match": [
+      "hold",
+      "isometric"
+     ],
+     "type": "time",
+     "how": "Palm up, hand just past the knee, wrist straight (in line with the forearm). Keep it completely still – the weight tries to bend the wrist down, you stop it. Effort about 7/10, elbow pain max 3/10."
+    },
+    {
+     "name": "Reps",
+     "match": [
+      "reps",
+      "curls?"
+     ],
+     "type": "reps",
+     "how": "Palm up, hand past the edge: lower the weight slowly as far as is comfortable (3 s), curl the wrist up (1 s). Use it once the hold feels easy and pain-free."
+    }
+   ]
   },
   {
    "name": "Wrist pronation",
@@ -1710,12 +1731,13 @@
    "svg": "<svg viewBox=\"0 0 200 170\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;stroke:var(--ink);stroke-width:5;stroke-linecap:round;fill:none\"><line x1=\"20\" y1=\"130\" x2=\"180\" y2=\"130\" style=\"stroke:var(--mut);stroke-width:2\"/><path d=\"M50 40 L60 118 L130 122\" /><path d=\"M130 122 L150 124\"><animate attributeName=\"d\" values=\"M130 122 L150 124;M130 122 L142 114;M130 122 L150 124\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M120 128 Q150 128 176 128\" style=\"stroke:var(--g);stroke-width:4\"><animate attributeName=\"d\" values=\"M120 128 Q150 128 176 128;M120 128 Q140 120 156 128;M120 128 Q150 128 176 128\" dur=\"2s\" repeatCount=\"indefinite\"/></path><text x=\"30\" y=\"158\" style=\"stroke:none;fill:var(--mut);font:12px sans-serif\">scrunch the towel with the toes</text></svg>"
   },
   {
-   "name": "Dead hang (bar or jugs)",
+   "name": "Dead hang",
    "cat": "Mobility",
    "match": [
     "dead\\s*hang",
     "passive\\s*hang",
-    "evening\\s*dead"
+    "evening\\s*dead",
+    "dead\\s*hang\\s*\\(bar"
    ],
    "desc": "Two-arm hang on a bar or big jugs – shoulders and spine. Not on an edge.",
    "how": [
@@ -1773,7 +1795,7 @@
     }
    ],
    "part": {
-    "label": "Dead hang (bar or jugs)",
+    "label": "Dead hang",
     "type": "time",
     "sets": 3,
     "work": 10,
@@ -1851,7 +1873,7 @@
    "svg": "<svg viewBox=\"0 0 200 170\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:320px;stroke:var(--ink);stroke-width:5;stroke-linecap:round;fill:none\"><line x1=\"20\" y1=\"132\" x2=\"180\" y2=\"132\" style=\"stroke:var(--mut);stroke-width:2\"/><g><line x1=\"100\" y1=\"74\" x2=\"100\" y2=\"118\"><animate attributeName=\"x1\" values=\"100;100;100;100;100\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"74;74;74;74;74\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"100;100;100;100;100\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"118;118;118;118;118\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"74\" x2=\"88\" y2=\"98\"><animate attributeName=\"x1\" values=\"100;100;100;100;100\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"74;74;74;74;74\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"88;88;88;88;88\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"98;98;98;98;98\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/></line><line x1=\"88\" y1=\"98\" x2=\"86\" y2=\"118\"><animate attributeName=\"x1\" values=\"88;88;88;88;88\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"98;98;98;98;98\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"86;86;86;86;86\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"118;118;118;118;118\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"74\" x2=\"112\" y2=\"98\"><animate attributeName=\"x1\" values=\"100;100;100;100;100\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"74;74;74;74;74\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"112;112;112;112;112\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"98;98;98;98;98\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/></line><line x1=\"112\" y1=\"98\" x2=\"114\" y2=\"118\"><animate attributeName=\"x1\" values=\"112;112;112;112;112\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"98;98;98;98;98\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"114;114;114;114;114\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"118;118;118;118;118\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"118\" x2=\"70\" y2=\"124\"><animate attributeName=\"x1\" values=\"100;100;100;100;100\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"118;118;118;118;118\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"70;70;70;70;70\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"124;118;124;124;124\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/></line><line x1=\"70\" y1=\"124\" x2=\"36\" y2=\"130\"><animate attributeName=\"x1\" values=\"70;70;70;70;70\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"124;118;124;124;124\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"36;36;36;36;36\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"130;112;130;130;130\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/></line><line x1=\"100\" y1=\"118\" x2=\"130\" y2=\"124\"><animate attributeName=\"x1\" values=\"100;100;100;100;100\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"118;118;118;118;118\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"130;130;130;130;130\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"124;124;124;118;124\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/></line><line x1=\"130\" y1=\"124\" x2=\"164\" y2=\"130\"><animate attributeName=\"x1\" values=\"130;130;130;130;130\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y1\" values=\"124;124;124;118;124\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"164;164;164;164;164\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y2\" values=\"130;130;130;112;130\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/></line><circle r=\"9\" cx=\"100\" cy=\"60\" fill=\"var(--card)\"><animate attributeName=\"cx\" values=\"100;100;100;100;100\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"cy\" values=\"60;60;60;60;60\" keyTimes=\"0.000;0.250;0.500;0.750;1.000\" dur=\"4s\" repeatCount=\"indefinite\"/></circle></g></svg>"
   },
   {
-   "name": "Mobility",
+   "name": "Yoga / mobility",
    "cat": "Mobility",
    "match": [
     "mobility",
@@ -1861,7 +1883,7 @@
     "frog",
     "down\\s*dog"
    ],
-   "desc": "Down Dog yoga or other stretching.",
+   "desc": "Down Dog yoga or other stretching – restorative, mobility and flexibility only.",
    "how": [
     "Open the Down Dog app and set Type, Boost and Length as written in today's plan note.",
     "Skip or change poses that hurt the elbow or fingers (long planks, chaturanga).",
@@ -1873,7 +1895,7 @@
     "sides": false
    },
    "part": {
-    "label": "Mobility",
+    "label": "Yoga / mobility",
     "type": "duration",
     "min": 20
    },

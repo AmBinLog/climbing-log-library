@@ -1,6 +1,6 @@
 {
  "type": "climbing-log-library",
- "version": 12,
+ "version": 14,
  "exercises": [
   {
    "name": "Weighted pull-up test",
@@ -339,11 +339,11 @@
    "match": [
     "yield"
    ],
-   "desc": "Overhead yielding isometric on a 20 mm edge – test.",
+   "desc": "Yielding isometric on a 20 mm edge: a load tries to open your grip and you hold it still – test.",
    "how": [
-    "Overhead pull on a 20 mm edge (cable or Tindeq).",
-    "Pull hard and hold against the load.",
-    "Keep the grip constant – don't let the fingers open."
+    "Hang a weight from the 20 mm edge (or hang from it) – the load must be free, not anchored.",
+    "Hold it still for the planned time without the fingers opening.",
+    "A Tindeq anchored to the floor or ceiling measures a pulling (overcoming) isometric instead – log which one you did."
    ],
    "form": {
     "type": "time",
@@ -473,7 +473,7 @@
      "match": [
       "density"
      ],
-     "how": "Long holds near max – builds tendon thickness and strength endurance."
+     "how": "Long holds (20–40 s) at a moderate load you could hold a bit longer – builds tendon thickness and strength endurance."
     },
     {
      "name": "Repeaters",
@@ -557,7 +557,7 @@
      "match": [
       "density"
      ],
-     "how": "Long holds near max – builds tendon thickness and strength endurance."
+     "how": "Long holds (20–40 s) at a moderate load you could hold a bit longer – builds tendon thickness and strength endurance."
     },
     {
      "name": "Repeaters",
@@ -643,7 +643,7 @@
      "match": [
       "density"
      ],
-     "how": "Long holds near max – builds tendon thickness and strength endurance."
+     "how": "Long holds (20–40 s) at a moderate load you could hold a bit longer – builds tendon thickness and strength endurance."
     },
     {
      "name": "Repeaters",
@@ -728,7 +728,7 @@
      "match": [
       "density"
      ],
-     "how": "Long holds near max – builds tendon thickness and strength endurance."
+     "how": "Long holds (20–40 s) at a moderate load you could hold a bit longer – builds tendon thickness and strength endurance."
     },
     {
      "name": "Repeaters",
@@ -813,7 +813,7 @@
      "match": [
       "density"
      ],
-     "how": "Long holds near max – tendon thickness and strength endurance."
+     "how": "Long holds (20–40 s) at a moderate load – tendon thickness and strength endurance."
     },
     {
      "name": "Curl-in",
@@ -900,7 +900,7 @@
    ],
    "desc": "Tindeq on a 20 mm edge, strap anchored to the floor – like an edge pick-up.",
    "how": [
-    "Anchor the Tindeq to the floor so the edge sits at hip height.",
+    "Anchor the Tindeq to the floor so the edge sits where your hand hangs with the arm straight (about mid-thigh).",
     "Half crimp on the 20 mm edge, arm straight, shoulder engaged.",
     "Read the kg live in the Tindeq app."
    ],
@@ -1367,9 +1367,9 @@
    ],
    "desc": "Wrist extensors: lift the back of the hand.",
    "how": [
-    "Forearm on the thigh or bench, palm down.",
-    "Only the wrist moves – lift the back of the hand up.",
-    "Light weight – extensors fatigue fast."
+    "Sit, forearm on the thigh or bench, palm down, the hand past the edge.",
+    "Only the wrist moves – lift the back of the hand up, lower slowly.",
+    "Light weight – the extensors (outer elbow side) tire fast. Balances all the gripping."
    ],
    "tempo": "Tempo: up 1 s · pause 1 s at the top · down 3 s · pause 1 s at the bottom.",
    "form": {
@@ -1439,11 +1439,12 @@
     "wrist\\s*flexion",
     "flexion\\s*hold"
    ],
-   "desc": "Isometric wrist flexion – inner elbow (medial) tendons.",
+   "desc": "Isometric hold for the wrist flexors – the main rehab for the inner (medial) elbow.",
    "how": [
-    "Forearm on the thigh, palm up, dumbbell in the hand.",
-    "Hold the wrist straight against the load.",
-    "Effort about 7/10, elbow pain max 3/10."
+    "Sit, forearm on the thigh, palm up, the hand hanging just past the knee.",
+    "Hold a dumbbell with the wrist straight – in line with the forearm, not bent up or down.",
+    "Keep it completely still for the planned time: the weight tries to bend the wrist down, you stop it.",
+    "Effort about 7/10, elbow pain max 3/10 – it should feel calmer afterwards, not worse."
    ],
    "tempo": "Tempo: load in slowly, hold completely still.",
    "form": {
@@ -1478,8 +1479,9 @@
    ],
    "desc": "Wrist flexors: curl the wrist up.",
    "how": [
-    "Forearm on the bench, palm up.",
-    "Curl the wrist up through the full range."
+    "Sit, forearm on the thigh or bench, palm up, the hand past the edge.",
+    "Lower the weight slowly as far as is comfortable, then curl the wrist up – only the wrist moves.",
+    "Same muscles as the wrist flexion hold, but moving: use it once the hold feels easy and pain-free."
    ],
    "tempo": "Tempo: up 1 s · pause 1 s · down 3 s.",
    "form": {
@@ -1512,13 +1514,14 @@
    "match": [
     "pronation"
    ],
-   "desc": "Rotate the forearm palm-down against the pronation/supination tool.",
+   "desc": "Turn the forearm palm-down against a load – works the pronator, an inner-elbow muscle. Pairs with the wrist flexion hold.",
    "how": [
-    "Forearm supported on a table, wrist neutral.",
-    "Use the pronation/supination tool with added weight.",
-    "Inner elbow tendons – pain max 3/10."
+    "Sit with the forearm on a table or your thigh, the hand past the edge, palm UP.",
+    "Hold the pronation/supination tool by the handle, the weighted end sticking out on the thumb side (a hammer works too).",
+    "Turn the hand from palm up towards thumb up – this lifts the heavy end. That turning direction is pronation.",
+    "More weight on the tool (or holding a hammer further from the head) = heavier. Pain max 3/10."
    ],
-   "tempo": "Tempo: rotate 2 s · pause 1 s · back 3 s (Reps) / hold still (Hold).",
+   "tempo": "Tempo: Hold – completely still. Reps – up 2 s · down 3 s.",
    "form": {
     "type": "time",
     "sides": true,
@@ -1533,7 +1536,7 @@
      "match": [
       "hold"
      ],
-     "how": "Hold the position still against the load.",
+     "how": "Turn halfway (heavy end about 45° up) and keep it still for the planned time – the weight tries to turn your palm back up, you stop it.",
      "type": "time"
     },
     {
@@ -1542,7 +1545,7 @@
       "reps",
       "rotation"
      ],
-     "how": "Controlled rotations through the full range.",
+     "how": "From palm up, turn slowly to thumb up (2 s) and back down even slower (3 s). Only the forearm turns – the elbow stays still.",
      "type": "reps"
     }
    ],
@@ -1564,12 +1567,14 @@
    "match": [
     "supination"
    ],
-   "desc": "Rotate the forearm palm-up against the pronation/supination tool.",
+   "desc": "Turn the forearm palm-up against a load – the opposite of pronation, outer-elbow side. Balances pronation work.",
    "how": [
-    "Forearm supported on a table, wrist neutral.",
-    "Use the pronation/supination tool with added weight."
+    "Sit with the forearm on a table or your thigh, the hand past the edge, palm DOWN.",
+    "Hold the pronation/supination tool by the handle, the weighted end sticking out on the thumb side (a hammer works too).",
+    "Turn the hand from palm down towards thumb up – this lifts the heavy end. That turning direction is supination.",
+    "More weight on the tool = heavier. Pain max 3/10."
    ],
-   "tempo": "Tempo: rotate 2 s · pause 1 s · back 3 s (Reps) / hold still (Hold).",
+   "tempo": "Tempo: Hold – completely still. Reps – up 2 s · down 3 s.",
    "form": {
     "type": "time",
     "sides": true,
@@ -1584,7 +1589,7 @@
      "match": [
       "hold"
      ],
-     "how": "Hold the position still against the load.",
+     "how": "Turn halfway (heavy end about 45° up) and keep it still – the weight tries to turn your palm back down, you stop it.",
      "type": "time"
     },
     {
@@ -1593,7 +1598,7 @@
       "reps",
       "rotation"
      ],
-     "how": "Controlled rotations through the full range.",
+     "how": "From palm down, turn slowly to thumb up (2 s) and back even slower (3 s). Elbow stays still.",
      "type": "reps"
     }
    ],
@@ -2385,7 +2390,7 @@
     "pull.?ups?",
     "chin.?ups?"
    ],
-   "desc": "Pull-ups – kg box: − = assisted, + = added weight.",
+   "desc": "Strict pull-ups. In the kg box: − = assisted (band or pulley), + = added weight.",
    "how": [
     "Full range: straight arms to chin over the bar.",
     "Shoulders engaged at the bottom.",

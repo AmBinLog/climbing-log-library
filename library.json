@@ -1,6 +1,6 @@
 {
  "type": "climbing-log-library",
- "version": 9,
+ "version": 10,
  "exercises": [
   {
    "name": "Critical Force test",
@@ -216,7 +216,8 @@
    "name": "Two-arm hangs 30 mm",
    "cat": "Fingers",
    "match": [
-    "two.?arm\\s*hangs?\\s*30"
+    "two.?arm\\s*hangs?\\s*30",
+    "density\\s*hangs?\\s*(–|-)?\\s*30"
    ],
    "desc": "Two-arm hangboard hangs on a 30 mm edge.",
    "how": [
@@ -1056,7 +1057,8 @@
    "name": "Reverse wrist curls",
    "cat": "Prevention",
    "match": [
-    "reverse\\s*wrist"
+    "reverse\\s*wrist",
+    "wrist\\s*extension"
    ],
    "desc": "Wrist extensors: lift the back of the hand.",
    "how": [
@@ -2299,9 +2301,10 @@
    "name": "Bench press",
    "cat": "Strength",
    "match": [
-    "bench\\s*press"
+    "bench\\s*press",
+    "chest\\s*press"
    ],
-   "desc": "Barbell bench press.",
+   "desc": "Bench press with a barbell or dumbbells.",
    "how": [
     "Shoulder blades pulled back, feet on the floor.",
     "Lower to the lower chest, press up in a slight arc."
@@ -2328,7 +2331,17 @@
     "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/0.jpg",
     "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/1.jpg"
    ],
-   "credit": "Photos: Free Exercise DB (public domain)"
+   "credit": "Photos: Free Exercise DB (public domain)",
+   "variants": [
+    {
+     "name": "Incline dumbbell",
+     "match": [
+      "i\\w*cl?ined",
+      "incline"
+     ],
+     "how": "Dumbbells on a bench set to 30–45°: more upper chest and front shoulder. Elbows about 45° from the body."
+    }
+   ]
   },
   {
    "name": "Chest fly",

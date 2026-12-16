@@ -1,6 +1,6 @@
 {
  "type": "climbing-log-library",
- "version": 15,
+ "version": 16,
  "exercises": [
   {
    "name": "Weighted pull-up test",
@@ -2481,7 +2481,7 @@
    "match": [
     "nordic"
    ],
-   "desc": "Eccentric hamstrings with fixed ankles.",
+   "desc": "Eccentric hamstrings with fixed ankles (bodyweight). On a cable machine use Hamstring curls – Cable hold instead.",
    "how": [
     "Kneel with the ankles fixed.",
     "Lower the body forward with hips straight.",
@@ -2515,9 +2515,10 @@
    "cat": "Strength",
    "match": [
     "hamstring\\s*curl",
-    "leg\\s*curl"
+    "leg\\s*curl",
+    "cable\\s*curl"
    ],
-   "desc": "Machine or slider hamstring curls.",
+   "desc": "Hamstring curls on a machine, cable or sliders.",
    "how": [
     "Curl the heels to the glutes.",
     "Hips stay down."
@@ -2544,7 +2545,32 @@
     "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Leg_Curls/0.jpg",
     "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Leg_Curls/1.jpg"
    ],
-   "credit": "Photos: Free Exercise DB (public domain)"
+   "credit": "Photos: Free Exercise DB (public domain)",
+   "variants": [
+    {
+     "name": "Cable hold",
+     "match": [
+      "cable",
+      "hold"
+     ],
+     "type": "intervals",
+     "sets": 3,
+     "reps": 8,
+     "rest": 90,
+     "phases": [
+      {
+       "n": "Hold at the top",
+       "s": 4
+      },
+      {
+       "n": "Lower slowly, raise slowly",
+       "s": 4,
+       "off": 1
+      }
+     ],
+     "how": "Each rep: hold the curled-up position until the beep (4 s), then lower slowly and curl back up slowly – the next hold starts at the top. 8 reps = one set. Log the kg."
+    }
+   ]
   },
   {
    "name": "Single-leg bridge",
